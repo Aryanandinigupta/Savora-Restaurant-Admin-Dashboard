@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 
 namespace Restuarant.Pages
 {
-    public class AlcoholModel : PageModel
+    public class MenumainModel : PageModel
     {
         public void OnGet()
         {

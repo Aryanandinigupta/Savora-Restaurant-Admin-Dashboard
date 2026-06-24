@@ -20,7 +20,7 @@
             <ul class="nav-links" id="navLinks">
                 <li><a asp-page="/Index">Home</a></li>
                 <li><a asp-page="/About">About Us</a></li>
-                <li><a asp-page="/Menu">Menu</a></li>
+                <li><a asp-page="/Menumain">Menu</a></li>
                 <li><a asp-page="/Gallery">Gallery</a></li>
                 <li><a asp-page="/ReserveSpot">Booking</a></li>
                 <li><a asp-page="/Contact">Contact</a></li>
@@ -46,8 +46,8 @@
 
             <!-- Footer Logo / Brand -->
             <div class="footer-brand">
-                <h3>Home of Flavours</h3>
-                <p>Authentic Indian cuisine crafted with tradition and taste.</p>
+                <h3>Savora</h3>
+                <p>Rooted in tradition. Refined for today.</p>
             </div>
 
             <!-- Footer Navigation -->
@@ -193,7 +193,7 @@
 
                 menu: () => {
                     addBotMessage("🍽 Opening our delicious menu page for you...");
-                    setTimeout(() => window.location.href = "/Menu", 1500);
+                    setTimeout(() => window.location.href = "/Menumain", 1500);
                 },
 
                 reservation: () => {
@@ -264,7 +264,6 @@
         <img src="~/Images/chatbot.jpg" alt="Savi Icon">
 
     </div>
-
     <!-- CHAT CONTAINER -->
     <div class="chat-container" id="chatContainer">
         <div class="chat-header">🌿 Savi – Savora Assistant
